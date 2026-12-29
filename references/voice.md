@@ -1,7 +1,5 @@
 # Voice
 
-**The default is `scripts/kokoro_voice.py` (see SKILL.md, Voice and delivery). The rest of this page applies only when the user asks for ElevenLabs or another voice.**
-
 The film is timed to the voice, so the voice comes before the picture. Use a free scratch voice to build against, then swap in the final one. The scene asks for line starts and spoken words, never fixed seconds, so it re-times itself.
 
 ## Scratch voice

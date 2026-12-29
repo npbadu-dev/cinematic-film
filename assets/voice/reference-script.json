@@ -1,0 +1,94 @@
+{
+ "title": "Voice reference",
+ "takes": [
+  {
+   "take": "T01",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Imagine sailing across an endless ocean.",
+     "spoken": "Imagine sailing across an endless ocean.",
+     "gap_after": 0.2
+    },
+    {
+     "id": 2,
+     "text": "The weather is clear. Your navigation systems are working. There is no land in sight, only thousands of miles of deep blue water.",
+     "spoken": "The weather is clear. Your navigation systems are working. There is no land in sight, only thousands of miles of deep blue water.",
+     "gap_after": 0.25
+    },
+    {
+     "id": 3,
+     "text": "And then... something goes wrong.",
+     "spoken": "And then... something goes wrong.",
+     "gap_after": 0.25
+    },
+    {
+     "id": 4,
+     "text": "Your ship disappears.",
+     "spoken": "Your ship disappears.",
+     "gap_after": 0.3
+    },
+    {
+     "id": 5,
+     "text": "No distress signal. No survivors. No explanation.",
+     "spoken": "No distress signal. No survivors. No explanation.",
+     "gap_after": 0.4
+    },
+    {
+     "id": 6,
+     "text": "Now imagine this happening not once, but dozens of times.",
+     "spoken": "Now imagine this happening not once, but dozens of times.",
+     "gap_after": 0.2
+    },
+    {
+     "id": 7,
+     "text": "Aircraft vanish from the sky. Entire ships disappear beneath the waves. And in some cases, not even a single piece of wreckage is ever recovered.",
+     "spoken": "Aircraft vanish from the sky. Entire ships disappear beneath the waves. And in some cases, not even a single piece of wreckage is ever recovered.",
+     "gap_after": 0.3
+    },
+    {
+     "id": 8,
+     "text": "For decades, these stories have surrounded one particular region of the Atlantic Ocean.",
+     "spoken": "For decades, these stories have surrounded one particular region of the Atlantic Ocean.",
+     "gap_after": 0.2
+    },
+    {
+     "id": 9,
+     "text": "A place known as the Bermuda Triangle.",
+     "spoken": "A place known as the Bermuda Triangle.",
+     "gap_after": 0.4
+    },
+    {
+     "id": 10,
+     "text": "Some believe it hides an extraordinary force capable of swallowing ships and aircraft without a trace.",
+     "spoken": "Some believe it hides an extraordinary force capable of swallowing ships and aircraft without a trace.",
+     "gap_after": 0.2
+    },
+    {
+     "id": 11,
+     "text": "Others believe the truth is far less supernatural, but perhaps even more fascinating.",
+     "spoken": "Others believe the truth is far less supernatural, but perhaps even more fascinating.",
+     "gap_after": 0.3
+    },
+    {
+     "id": 12,
+     "text": "So what really happens inside the Bermuda Triangle?",
+     "spoken": "So what really happens inside the Bermuda Triangle?",
+     "gap_after": 0.2
+    },
+    {
+     "id": 13,
+     "text": "And why has this relatively ordinary stretch of ocean become one of the greatest mysteries in modern history?",
+     "spoken": "And why has this relatively ordinary stretch of ocean become one of the greatest mysteries in modern history?",
+     "gap_after": 0.4
+    },
+    {
+     "id": 14,
+     "text": "Welcome to Endless Atlas.",
+     "spoken": "Welcome to Endless Atlas.",
+     "gap_after": 0.3
+    }
+   ]
+  }
+ ]
+}

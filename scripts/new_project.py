@@ -38,7 +38,7 @@ def main():
         s = json.loads(sp.read_text()); s["title"] = a.title
         sp.write_text(json.dumps(s, indent=1, ensure_ascii=False) + "\n")
     print(f"created {dst} from {src.name}")
-    print("next: write script.json, then  make_beats.py -> tts_say.py -> split_takes.py -> build_narration.py")
+    print("next: write script.json, then  make_beats.py -> kokoro_voice.py")
 
 
 if __name__ == "__main__":

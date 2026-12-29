@@ -156,6 +156,15 @@ class Doc:
         """When `word` is spoken in line i, by its letter share of the line (pauses spread evenly).
         Search the SPOKEN text: "1929" is spoken "nineteen twenty-nine", so ask for "nineteen"."""
         vo = self.seg[i]["vo"]
+        if self.seg[i].get("words"):                    # exact times from the voice model
+            at, hit = -1, 0
+            for _ in range(nth + 1):
+                at = vo.lower().find(word.lower(), hit); hit = at + 1
+                if at < 0:
+                    break
+            if at >= 0:
+                return [w for w in self.seg[i]["words"] if w["at"] <= at][-1:][0]["start"] if any(
+                    w["at"] <= at for w in self.seg[i]["words"]) else self.seg[i]["start"]
         letters = re.sub(r"[^a-z]", "", vo.lower())
         idx, start = -1, 0
         for _ in range(nth + 1):
